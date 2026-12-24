@@ -1,10 +1,11 @@
 @font-face{font-family:Lora;src:url("fonts/Lora.ttf") format("truetype");font-weight:400 700;font-display:swap}
 @font-face{font-family:Manrope;src:url("fonts/Manrope.ttf") format("truetype");font-weight:200 800;font-display:swap}
+@font-face{font-family:Bengali;src:url("fonts/NotoSansBengali.ttf") format("truetype");font-weight:100 900;font-display:swap}
 @font-face{font-family:Amiri;src:url("fonts/Amiri.ttf") format("truetype");font-display:swap}
 :root{
  color-scheme:light dark;
  --paper:#fcf5e8;--ink:#162e36;--muted:#475c61;--sea:#11574f;--metal:#864118;--line:#cfbc9e;--wash:#fffaf0;
- --serif:Lora,Amiri,Georgia,serif;
+ --serif:Lora,Amiri,Bengali,Georgia,serif;
 }
 @media(prefers-color-scheme:dark){
  :root{--paper:#09182b;--ink:#fcf5e8;--muted:#bfccda;--sea:#91ded4;--metal:#ffd38a;--line:#635843;--wash:#13263b}
@@ -12,7 +13,7 @@
 *{box-sizing:border-box}
 body{
  background:var(--paper);color:var(--ink);margin:auto;width:min(66rem,91%);
- font:500 1.045rem/1.77 Manrope,Amiri,sans-serif;overflow-wrap:anywhere;
+ font:500 1.045rem/1.77 Manrope,Amiri,Bengali,sans-serif;overflow-wrap:anywhere;
 }
 a{color:var(--sea);text-decoration-thickness:1px;text-underline-offset:.23em}
 a:hover{color:var(--metal)}
